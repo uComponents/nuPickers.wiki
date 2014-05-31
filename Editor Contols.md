@@ -1,4 +1,3 @@
-# Editor Controls
 
 * CheckBox
 
