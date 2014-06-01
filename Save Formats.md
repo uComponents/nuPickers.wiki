@@ -23,12 +23,15 @@ All Pickers can be configured with a Save Format to determine how the selected i
 # XML
 ```
 <PickedOptions>
+
   <PickedOption Key="keyValue1">
     <!CDATA[labelValue1]]>
   </PickedOption>
+
   <PickedOption Key="keyValue2">
     <!CDATA[labelValue2]]>
   </PickedOption>
+
   ...
 </PickedOptions>
 ```
