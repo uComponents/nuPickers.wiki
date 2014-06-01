@@ -2,10 +2,10 @@ All Pickers can be configured with a Save Format to determine how the selected i
 
 [[Images/SaveFormatConfig.png]]
 
-# CSV
+## CSV
 `"keyValue1, keyValue2, ..."`
 
-# JSON
+## JSON
 ```
 [
   { 
@@ -20,7 +20,7 @@ All Pickers can be configured with a Save Format to determine how the selected i
 ]
 ```
 
-# XML
+## XML
 ```
 <PickedOptions>
 
