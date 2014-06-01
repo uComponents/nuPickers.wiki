@@ -1,11 +1,8 @@
+CheckBox, DropDown and RadioButton are all standard UI controls, whilst the PrefetchList and TypeaheadList UI controls offer more granular validation options and the ability to sort.
 
-* CheckBox
+All Pickers respect the Umbraco Mandatory flag (as set when configuring a Property Editor on a Data Type), whilst the List Pickers can also have the option to specify a min / max range for the number of picked items, as well an option to allow duplicates.
 
-* DropDown
 
-* PrefetchList
 
-* RadioButton
 
-* TypeaheadList
 
