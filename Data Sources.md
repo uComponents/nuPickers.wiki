@@ -7,7 +7,7 @@ An enum can be configured by first selecting the assembly (or App_Code folder) t
 
 [[Images/EnumDataSourceConfig.png]]
 
-The enum can be further configured by decorating it with optional attributes:
+By default each enum item name and it's value are used for a label and key respectively - this behaviour can be overridden with optional attributes:
 ```
 using nuComponents.Shared.EnumDataSource;
 
@@ -29,8 +29,10 @@ public enum ExampleColours
 ```
 
 
-## Relations
+## Relation
+TODO:
 
 ## Sql
+
 
 ## Xml
