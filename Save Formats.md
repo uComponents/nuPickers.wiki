@@ -1,9 +1,9 @@
-All Pickers can be configured with a Save Format to determine how the selected items are stored:
-
-# CSV
+All Pickers can be configured with a Save Format to specify how selected items are saved:
+[[Images/SaveFormatConfig.png]]
+## CSV
 `"keyValue1, keyValue2, ..."`
 
-# JSON
+## JSON
 ```
 [
   { 
@@ -18,15 +18,18 @@ All Pickers can be configured with a Save Format to determine how the selected i
 ]
 ```
 
-# XML
+## XML
 ```
 <PickedOptions>
+
   <PickedOption Key="keyValue1">
     <!CDATA[labelValue1]]>
   </PickedOption>
+
   <PickedOption Key="keyValue2">
     <!CDATA[labelValue2]]>
   </PickedOption>
+
   ...
 </PickedOptions>
 ```
