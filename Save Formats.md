@@ -1,5 +1,7 @@
 All Pickers can be configured with a Save Format to determine how the selected items are stored:
 
+[[Images/SaveFormatConfig.png]]
+
 # CSV
 `"keyValue1, keyValue2, ..."`
 
