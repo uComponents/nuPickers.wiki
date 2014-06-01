@@ -1,11 +1,11 @@
 Data Sources are used to supply a collection of Key / Label pairs to the Editor Controls (both the key and label are returned as strings).
 
 
-# Enum
+## Enum
 
 An enum can be configured by first selecting the assembly (or App_Code folder) to reflect, and then the specific enum:
 
-![](https://raw.githubusercontent.com/wiki/uComponents/nuComponents/Images/EnumDataSourceConfig.png)
+[[Images/EnumDataSourceConfig.png]]
 
 The enum can be further configured by decorating it with optional attributes:
 ```
@@ -29,8 +29,8 @@ public enum ExampleColours
 ```
 
 
-# Relations
+## Relations
 
-# Sql
+## Sql
 
-# Xml
+## Xml
