@@ -6,6 +6,5 @@ All Property Editors (except DropDown) support [[Custom Labels]].
 
 All Pickers support [[Relation Mapping]].
 
-
-
+All Pickers have a [[Save Format]].
 
