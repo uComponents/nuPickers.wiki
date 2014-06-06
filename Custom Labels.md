@@ -1,4 +1,4 @@
-Custom labels offer the ability to customise the mark-up for each option; by default the label value is supplied by the [[Data Source|Data Sources]], but this can be overridden when specifying a **Label Macro** in the configuration:
+Custom labels offer the ability to customise the mark-up for each option in the [[Editor Control|Editor Controls]]; by default the label value is supplied by the [[Data Source|Data Sources]], but this can be overridden when specifying a **Label Macro** in the configuration:
 
 ![](https://raw.githubusercontent.com/wiki/uComponents/nuComponents/Images/CustomLabelsConfig.png)
 
