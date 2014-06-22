@@ -1,9 +1,14 @@
-| Property Editor                 | Save Formats | Relation Mapping  | Custom Labels |
+| Property Editor                 | [[Save Formats]] | [[Relation Mapping]]  | [[Custom Labels]] |
 | ---------------------------------------|:--------------------:|:--------------------------:|:---------------------:|
-| Enum CheckBox Picker    | csv, xml, json  | X                         |  X                   |
-| Enum DropDown Picker     | csv, xml, json | X                         |                       |
-| Enum PrefetchList Picker  | csv, xml, json  | X                        |  X                    |
-| Enum RadioButton Picker  | csv, xml, json | X                         |  X                   |
+| Enum CheckBox Picker    | csv, xml, json  |                          |  X                   |
+| Enum DropDown Picker     | csv, xml, json |                          |                       |
+| Enum PrefetchList Picker  | csv, xml, json  |                         |  X                    |
+| Enum RadioButton Picker  | csv, xml, json |                          |  X                   |
+| Json CheckBox Picker        | csv, xml, json | X                         |  X                    |
+| Json DropDown Picker        | csv, xml, json | X                         |                        |
+| Json PrefetchList Picker      | csv, xml, json | X                         |  X                    |
+| Json RadioButton Picker     | csv, xml, json | X                          |  X                    |
+| Json TypeaheadList Picker  | csv, xml, json | X                         |  X                    |
 | Relation Matches              |           -          |      -                     |  X                   |
 | Sql CheckBox Picker        | csv, xml, json | X                         |  X                    |
 | Sql DropDown Picker        | csv, xml, json | X                         |                        |
