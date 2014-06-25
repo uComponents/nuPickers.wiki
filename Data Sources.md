@@ -23,7 +23,7 @@ public enum ExampleColours
   AuqaMarine  
 }
 ```
-## JSON
+## Json
 
 ## Lucene
 
