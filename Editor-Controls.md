@@ -4,7 +4,7 @@ All Pickers respect the Umbraco Mandatory flag (as set when configuring a Proper
 
 All Property Editors (except DropDown) support [[Custom Labels]].
 
-All Pickers support [[Relation Mapping]].
+All Pickers (except Enum) support [[Relation Mapping]].
 
 All Pickers have a [[Save Format|Save Formats]].
 
