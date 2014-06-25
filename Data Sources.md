@@ -23,7 +23,9 @@ public enum ExampleColours
   AuqaMarine  
 }
 ```
+## JSON
 
+## Lucene
 
 ## Relation
 [[Images/RelationDataSourceConfig.png]]
