@@ -1,9 +1,9 @@
-Custom labels are optional but offer the ability to fully customise the mark-up for each item in the [[Editor Control|Editor Controls]]; by default the label value is supplied by the [[Data Source|Data Sources]], but this can be overridden by selecting a Macro in the _Custom Label_ configuration.
+Custom labels are optional but offer the ability to fully customise the mark-up for each item in the [[Editor Control|Editor Controls]]; by default the label value is supplied by the [[Data Source|Data Sources]], but this can be overridden by selecting a Macro for the Custom Label configuration.
 
-When a Macro is set, it's executed for each item in turn, and the resulting response used for the label value (if an empty response is returned then the item is excluded - this has an additional benefit of being able to filter out items with custom logic).
+When a Macro is set, it's executed for each item in turn and the resulting response used for the label value (if an empty response is returned, then the item is excluded - this has an additional benefit of being able to filter out with custom logic).
 
 ### Example
-As an example we'll use a CheckBox Picker, configured to select Members, and use a Custom Label to add a profile image:
+As an example we'll use a CheckBox Picker configured to select Members, and use a Custom Label to add a profile image:
 
 #### From:
 [[Images/CustomLabelExampleBefore.png]]
