@@ -1,6 +1,11 @@
 | Property Editor                 | [[Save Formats]] | [[Relation Mapping]] | [[Custom Labels]]
 | ---------------------------------------|:--------------------:|:--------------------------:|:---------------------:|
-| [Enum](https://github.com/uComponents/nuComponents/wiki/Data-Sources#enum) CheckBox [Picker](https://github.com/uComponents/nuComponents/wiki/Editor-Controls)    | csv, xml, json  |                          |  X                   |
+| [DotNet](https://github.com/uComponents/nuComponents/wiki/Data-Sources#dotnet) CheckBox [Picker](https://github.com/uComponents/nuComponents/wiki/Editor-Controls)| csv, xml, json | X                         |  X                    |
+| DotNet DropDown Picker        | csv, xml, json | X                         |                        |
+| DotNet PrefetchList Picker      | csv, xml, json | X                         |  X                    |
+| DotNet RadioButton Picker     | csv, xml, json | X                          |  X                    |
+| DotNet TypeaheadList Picker  | csv, xml, json | X                         |  X                    |
+| [Enum](https://github.com/uComponents/nuComponents/wiki/Data-Sources#enum) CheckBox Picker    | csv, xml, json  |                          |  X                   |
 | Enum DropDown Picker     | csv, xml, json |                          |                       |
 | Enum PrefetchList Picker  | csv, xml, json  |                         |  X                    |
 | Enum RadioButton Picker  | csv, xml, json |                          |  X                   |
