@@ -10,7 +10,7 @@ An enum can be configured by first selecting the assembly (or App_Code folder) t
 
 By default each enum item name and it's value are used for a label and key respectively, although this behaviour can be overridden with optional attributes:
 ```
-using nuComponents.Shared.EnumDataSource;
+using nuPickers.Shared.EnumDataSource;
 
 public enum ExampleColours
 {
