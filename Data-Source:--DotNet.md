@@ -11,9 +11,9 @@ public class ExampleDotNetDataSource : IDotNetDataSource
   }
 }
 ```
+[[Images/DotNetConfig.png]]
 
 In order to supply data to this method, string properties can be added to the class and marked with an attribute such that they are then rendered as additional options during the data-type configuration.
-
 ```
 using System.Collections.Generic;
 using nuPickers.Shared.DotNetDataSource;
@@ -29,3 +29,4 @@ public class ExampleDotNetDataSource : IDotNetDataSource
   }
 }
 ```
+[[Images/DotNetConfigProperty.png]]
