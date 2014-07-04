@@ -1,4 +1,4 @@
-The DotNet Pickers can be configured with any custom class that implements IDotNetDataSource (available in the nuPickers.Shared.DotNetDataSource namespace), for example:
+The DotNet Pickers can be configured with any custom class that implements IDotNetDataSource, for example:
 ```
 using System.Collections.Generic;
 using nuPickers.Shared.DotNetDataSource;
