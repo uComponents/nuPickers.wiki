@@ -30,3 +30,6 @@ public class ExampleDotNetDataSource : IDotNetDataSource
 }
 ```
 [[Images/DotNetConfigProperty.png]]
+
+
+__Example:__ [nuPickers Flickr Pickers](http://blog.hendyracher.co.uk/nupickers-flickr-pickers/)
