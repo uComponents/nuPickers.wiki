@@ -13,7 +13,11 @@ As an example we'll use a CheckBox Picker configured to select Members, and use 
 
 #### Step 2 - Specify any Parameters that will be used:
 Any of the following parameters can be used (but they must be specified):
+
+* _contextId_ - the current document / media or member being edited
+* _propertyAlias_ - the property alias of the picker
 * _key_ - the key value of the current item being processed
+* _label_ - the label value of the current item being processed
 * _keys_ - the full collection of all item keys
 * _counter_ - the index of the current item being processed
 * _total_ - the total number of items
