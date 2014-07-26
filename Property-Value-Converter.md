@@ -2,9 +2,9 @@
 
 All nuPicker property editors return a "Picker" object. Picker has a property "PickedKeys" which is a `IEnumerable<string>` this  collection will always contain the raw keys (id's etc) of the picked items.
 
-For all of the typed models you will need to have a reference to nuPickers.PropertyValueConverters. 
+For all of the typed models you will need to have a reference to nuPickers. 
 
-e.g. `@using nuPickers.PropertyValueConverters`
+e.g. `@using nuPickers`
 
 ## Rendering the nuPicker Raw Keys
 
@@ -65,16 +65,16 @@ If your picked keys are either Umbraco Content, Media or Members then these meth
 	    </ul>
 	}
 
-### AsEnum&lt;T&gt; and AsEnum
+### AsEnums&lt;T&gt; and AsEnums
 
 If you are using the Enum Pickers then you can use these methods to easily be returned the Enum that was selected
 
 #### Strongly Typed IPublishedContent Model Example
 
 	@{
-	    var pickedEnum = Model.Content.GetPropertyValue<Picker>("enumCheckboxPicker");
+	    var pickedEnums = Model.Content.GetPropertyValue<Picker>("enumCheckboxPicker");
 	    <ul>
-	        @foreach (var myEnum in pickedEnum.AsEnum<MyEnumType>())
+	        @foreach (var myEnum in pickedEnums.AsEnums<MyEnumType>())
 	        {
 	            <li>@myEnum</li>
 	        }
@@ -84,9 +84,9 @@ If you are using the Enum Pickers then you can use these methods to easily be re
 #### DynamicPublishedContent Model Example
 	
 	@{
-	    var pickedEnum = CurrentPage.enumCheckboxPicker;
+	    var pickedEnums = CurrentPage.enumCheckboxPicker;
 	    <ul>
-	        @foreach (var myEnum in pickedEnum.AsEnum())
+	        @foreach (var myEnum in pickedEnums.AsEnums())
 	        {
 	            <li>@myEnum</li>
 	        }
