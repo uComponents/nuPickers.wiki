@@ -12,7 +12,7 @@ As an example we'll use a CheckBox Picker configured to select Members, and use 
 [[Images/CustomLabelExampleNewMacro.png]]
 
 #### Step 2 - Specify any Parameters that will be used:
-Any of the following parameters can be used (but they must be specified):
+Any of the following parameters can be used (but they must be specified if used):
 
 * _contextId_ - the current document / media or member being edited
 * _propertyAlias_ - the property alias of the picker
