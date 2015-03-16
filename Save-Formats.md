@@ -26,7 +26,7 @@ All Pickers can be configured with a Save Format to determine how the selected i
 
   <Picked Key="keyValue1">
     <!CDATA[labelValue1]]>
-  </PickedOption>
+  </Picked>
 
   <Picked Key="keyValue2">
     <!CDATA[labelValue2]]>
