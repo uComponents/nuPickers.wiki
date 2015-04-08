@@ -12,9 +12,11 @@ Three XPath expressions are required to configure how key / labels are generated
 
 * Select all nodes with alias **NewsItem** or **DateEvent**: `//NewsItem | //DateEvent`
 
-* Select all nodes with alias **NewsItem** or **DateEvent** that are hidden: `//*[self::NewsItem or self::DateEvent][umbracoNaviHide = 1]`
+* Select all nodes with alias **NewsItem** or **DateEvent** that are hidden:  
+`//*[self::NewsItem or self::DateEvent][umbracoNaviHide = 1]`
 
-* All **Textpage** nodes where a media item has been selected in their **pageImage** property: `//Textpage[normalize-space(pageImage)]`
+* All **Textpage** nodes where a media item has been selected in their **pageImage** property:  
+`//Textpage[normalize-space(pageImage)]`
 
 ### Media
 
