@@ -35,3 +35,6 @@ All Pickers can be configured with a Save Format to determine how the selected i
   ...
 </Picker>
 ```
+
+
+In addition to these save formats, there's also a  [[Relations Only|Relation Mapping]] option where a local value is not stored, this causes the relations data to be become the primary data source.
