@@ -1,6 +1,6 @@
 ### Pickers
 
-[[CheckBox | Editor Control CheckBox Picker]], [[DropDown | Editor Control DropDownPicker]] and [[RadioButton | Editor Control RadioButton Picker]] are all standard UI controls, whilst the [[PrefetchList | Editor Control PrefetchList Picker]] and [[TypeaheadList | Editor Control TypeaheadList Picker ]]controls offer more granular validation options and the ability to sort.
+[[CheckBox | Editor Control CheckBox Picker]], [[DropDown | Editor Control DropDown Picker]] and [[RadioButton | Editor Control RadioButton Picker]] are all standard UI controls, whilst the [[PrefetchList | Editor Control PrefetchList Picker]] and [[TypeaheadList | Editor Control TypeaheadList Picker ]]controls offer more granular validation options and the ability to sort.
 
 
 ### Non-Pickers
