@@ -1,13 +1,8 @@
 ### Pickers
 
-CheckBox, DropDown and RadioButton are all standard UI controls, whilst the PrefetchList and TypeaheadList UI controls offer more granular validation options and the ability to sort.
+[[CheckBox | Editor Control CheckBox Picker]], [[DropDown | Editor Control DropDownPicker]] and [[RadioButton | Editor Control RadioButton Picker]] are all standard UI controls, whilst the [[PrefetchList | Editor Control PrefetchList Picker]] and [[TypeaheadList | Editor Control TypeaheadList Picker ]]controls offer more granular validation options and the ability to sort.
 
-_Example PrefetchList Picker_
 
-[[Images/EditorControlPrefetchListPicker.png]]
+### Non-Pickers
 
-_Example TypeaheadList Picker_
-
-[[Images/EditorControlTypeaheadListPicker.png]]
-
-### RelationLabels
+Read only rendering of items as supplied by [[Data Sources | Data Sources]]. Currently only [[RelationLabels | Editor Control Relation Labels]] exists.
