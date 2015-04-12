@@ -1,6 +1,4 @@
-# Rendering nuPickers with Razor
-
-All nuPicker property editors return a "Picker" object. Picker has a property "PickedKeys" which is a `IEnumerable<string>` this  collection will always contain the raw keys (id's etc) of the picked items.
+All nuPicker property editors return a [[Picker|https://github.com/uComponents/nuPickers/blob/master/source/nuPickers/Picker.cs]] object. This has a property "PickedKeys" which is a `IEnumerable<string>` this  collection will always contain the raw keys (id's etc) of the picked items.
 
 For all of the typed models you will need to have a reference to nuPickers. 
 
