@@ -15,3 +15,5 @@ If the Save Format is set to Relations Only, this ensures no local value is stor
 For example using a picker to pick related products, and product 1 picks product 3, then product 3 will be updated such that it has picked product 1.
 
 Regardless as to the Save Format (or Relations Only) the picked values can be obtained via the [[Property Value Converter]].
+
+It should be noted that whilst relations offer two way lookup, querying them can be slow (as it involves a database hit).
