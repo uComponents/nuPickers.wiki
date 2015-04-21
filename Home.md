@@ -7,3 +7,5 @@ Optional [[Custom Labels|Custom-Labels]] allow for full control of each item's m
 ## Useful Links
 
 http://skrift.io/articles/archive/the-king-is-dead-long-live-the-king/
+
+http://www.proworks.com/blog/2015/04/20/simple-and-cool-use-for-the-nupickers-umbraco-package-for-v7/
