@@ -33,3 +33,10 @@ public class ExampleDotNetDataSource : IDotNetDataSource
 
 
 __Example:__ [nuPickers Flickr Pickers](http://blog.hendyracher.co.uk/nupickers-flickr-pickers/)
+
+### Property Editors
+* [[DotNet CheckBox Picker|Property Editor DotNet CheckBox Picker]]
+* [[DotNet DropDown Picker|Property Editor DotNet DropDown Picker]]
+* [[DotNet Labels|Property Editor DotNet Labels]]
+* [[DotNet PrefetchList Picker|Property Editor DotNet PrefetchList Picker]]
+* [[DotNet TypeaheadList Picker|Property Editor DotNet TypeaheadList Picker]]
