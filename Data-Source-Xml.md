@@ -23,3 +23,12 @@ Three XPath expressions are required to configure how key / labels are generated
 * Select all media files *less than 5KB in size*: `//*[umbracoBytes < 5120]`
 
 * Select only Folders *at the root level* of the Media tree: `//Folder[@parentID = -1]`
+
+
+### Property Editors
+* [[Xml CheckBox Picker|Property Editor Xml CheckBox Picker]]
+* [[Xml DropDown Picker|Property Editor Xml DropDown Picker]]
+* [[Xml Labels|Property Editor Xml Labels]]
+* [[Xml PrefetchList Picker|Property Editor Xml PrefetchList Picker]]
+* [[Xml RadioButton Picker|Property Editor Xml RadioButton Picker]]
+* [[Xml TypeaheadList Picker|Property Editor Xml TypeaheadList Picker]]
