@@ -2,6 +2,7 @@
 [[Images/EditorControlCheckBoxPickerConfig.png]]
 
 ### Editor
+[[Images/EditorControlCheckBoxPicker.png]]
 
 ### Property Editors
 * [[DotNet CheckBox Picker|Property Editor DotNet CheckBox Picker]]
