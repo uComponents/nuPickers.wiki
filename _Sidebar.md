@@ -1,7 +1,6 @@
 * [[Home|Home]]
 * [[Data Sources|Data Sources]]
 * [[Editor Controls|Editor Controls]]
-* [[Property Editors|Property Editors]]
 * [[Custom Labels|Custom Labels]]
 * [[Relation Mapping|Relation Mapping]]
 * [[Save Formats|Save Formats]]
