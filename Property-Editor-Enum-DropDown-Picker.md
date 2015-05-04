@@ -1,4 +1,4 @@
-### Enum CheckBox Picker
+### Enum DropDown Picker
 
 * Data Source: [[Enum|Data Source Enum]]
 * Editor Control: [[DropDown Picker|Editor Control DropDown Picker]]
