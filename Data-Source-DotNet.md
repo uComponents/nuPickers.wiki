@@ -5,7 +5,7 @@ using nuPickers.Shared.DotNetDataSource;
 
 public class ExampleDotNetDataSource : IDotNetDataSource
 {
-  IEnumerable<KeyValuePair<string, string>> IDotNetDataSource.GetEditorDataItems()
+  IEnumerable<KeyValuePair<string, string>> IDotNetDataSource.GetEditorDataItems(int contextId)
   {
     // return a collection of key / labels for picker
   }
@@ -23,7 +23,7 @@ public class ExampleDotNetDataSource : IDotNetDataSource
   [DotNetDataSource(Title="Example Property", Description="example description")]
   public string ExampleProperty { get; set; }
 
-  IEnumerable<KeyValuePair<string, string>> IDotNetDataSource.GetEditorDataItems()
+  IEnumerable<KeyValuePair<string, string>> IDotNetDataSource.GetEditorDataItems(int contextId)
   {
     // return a collection of key / labels for picker
   }
