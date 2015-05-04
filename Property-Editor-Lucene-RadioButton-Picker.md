@@ -1,4 +1,3 @@
-### Lucene RadioButton Picker
 
 * Data Source: [[Lucene|Data Source Lucene]]
 * Editor Control: [[RadioButton Picker|Editor Control RadioButton Picker]]

@@ -1,4 +1,3 @@
-### Xml TypeaheadList Picker
 
 * Data Source: [[Xml|Data Source Xml]]
 * Editor Control: [[TypeaheadList Picker|Editor Control TypeaheadList Picker]]

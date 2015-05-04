@@ -1,4 +1,3 @@
-### Lucene TypeaheadList Picker
 
 * Data Source: [[Lucene|Data Source Lucene]]
 * Editor Control: [[TypeaheadList Picker|Editor Control TypeaheadList Picker]]

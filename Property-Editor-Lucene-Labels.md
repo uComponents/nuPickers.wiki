@@ -1,4 +1,3 @@
-### Lucene Labels
 
 * Data Source: [[Lucene|Data Source Lucene]]
 * Editor Control: [[Labels|Editor Control Labels]]

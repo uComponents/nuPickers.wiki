@@ -1,4 +1,3 @@
-### DotNet PrefetchList Picker
 
 * Data Source: [[DotNet|Data Source DotNet]]
 * Editor Control: [[PrefetchList Picker|Editor Control PrefetchList Picker]]

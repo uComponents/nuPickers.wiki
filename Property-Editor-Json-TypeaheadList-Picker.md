@@ -1,4 +1,3 @@
-### Json TypeaheadList Picker
 
 * Data Source: [[Json|Data Source Json]]
 * Editor Control: [[TypeaheadList Picker|Editor Control TypeaheadList Picker]]

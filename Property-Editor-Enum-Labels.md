@@ -1,4 +1,3 @@
-### Enum Labels
 
 * Data Source: [[Enum|Data Source Enum]]
 * Editor Control: [[Labels|Editor Control Labels]]

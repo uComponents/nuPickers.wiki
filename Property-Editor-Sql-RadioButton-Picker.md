@@ -1,4 +1,3 @@
-### Sql RadioButton Picker
 
 * Data Source: [[Sql|Data Source Sql]]
 * Editor Control: [[RadioButton Picker|Editor Control RadioButton Picker]]

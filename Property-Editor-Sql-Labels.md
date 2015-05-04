@@ -1,4 +1,3 @@
-### Sql Labels
 
 * Data Source: [[Sql|Data Source Sql]]
 * Editor Control: [[Labels|Editor Control Labels]]

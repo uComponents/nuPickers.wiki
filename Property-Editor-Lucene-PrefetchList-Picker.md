@@ -1,4 +1,3 @@
-### Lucene PrefetchList Picker
 
 * Data Source: [[Lucene|Data Source Lucene]]
 * Editor Control: [[PrefetchList Picker|Editor Control PrefetchList Picker]]

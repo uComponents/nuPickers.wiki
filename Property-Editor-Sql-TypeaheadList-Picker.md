@@ -1,4 +1,3 @@
-### Sql TypeaheadList Picker
 
 * Data Source: [[Sql|Data Source Sql]]
 * Editor Control: [[TypeaheadList Picker|Editor Control TypeaheadList Picker]]

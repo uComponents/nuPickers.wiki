@@ -1,4 +1,3 @@
-### Lucene CheckBox Picker
 
 * Data Source: [[Lucene|Data Source Lucene]]
 * Editor Control: [[CheckBox Picker|Editor Control CheckBox Picker]]

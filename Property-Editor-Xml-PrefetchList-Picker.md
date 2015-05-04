@@ -1,4 +1,3 @@
-### Xml PrefetchList Picker
 
 * Data Source: [[Xml|Data Source Xml]]
 * Editor Control: [[PrefetchList Picker|Editor Control PrefetchList Picker]]

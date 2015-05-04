@@ -1,4 +1,3 @@
-### Xml CheckBox Picker
 
 * Data Source: [[Xml|Data Source Xml]]
 * Editor Control: [[CheckBox Picker|Editor Control CheckBox Picker]]

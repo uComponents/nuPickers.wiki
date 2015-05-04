@@ -1,5 +1,3 @@
-### DotNet Labels
-
 
 * Data Source: [[DotNet|Data Source DotNet]]
 * Editor Control: [[Labels|Editor Control Labels]]

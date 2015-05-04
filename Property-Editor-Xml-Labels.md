@@ -1,4 +1,3 @@
-### Xml Labels
 
 * Data Source: [[Xml|Data Source Xml]]
 * Editor Control: [[Labels|Editor Control Labels]]

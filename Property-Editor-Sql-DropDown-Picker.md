@@ -1,4 +1,3 @@
-### Sql DropDown Picker
 
 * Data Source: [[Sql|Data Source Sql]]
 * Editor Control: [[DropDown Picker|Editor Control DropDown Picker]]

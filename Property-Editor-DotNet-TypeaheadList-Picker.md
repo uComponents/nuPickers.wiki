@@ -1,4 +1,3 @@
-### DotNet TypeaheadList Picker
 
 * Data Source: [[DotNet|Data Source DotNet]]
 * Editor Control: [[TypeaheadList Picker|Editor Control TypeaheadList Picker]]

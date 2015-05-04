@@ -1,4 +1,3 @@
-### Relation Labels
 
 * Data Source: [[Relation|Data Source Relation]]
 * Editor Control: [[Labels|Editor Control Labels]]

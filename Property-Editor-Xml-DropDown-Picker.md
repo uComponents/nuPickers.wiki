@@ -1,4 +1,3 @@
-### Xml DropDown Picker
 
 * Data Source: [[Xml|Data Source Xml]]
 * Editor Control: [[DropDown Picker|Editor Control DropDown Picker]]

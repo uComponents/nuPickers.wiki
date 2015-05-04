@@ -1,4 +1,3 @@
-### Lucene DropDown Picker
 
 * Data Source: [[Lucene|Data Source Lucene]]
 * Editor Control: [[DropDown Picker|Editor Control DropDown Picker]]

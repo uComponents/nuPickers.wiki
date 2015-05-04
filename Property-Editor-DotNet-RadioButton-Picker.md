@@ -1,4 +1,3 @@
-### DotNet RadioButton Picker
 
 * Data Source: [[DotNet|Data Source DotNet]]
 * Editor Control: [[RadioButton Picker|Editor Control RadioButton Picker]]

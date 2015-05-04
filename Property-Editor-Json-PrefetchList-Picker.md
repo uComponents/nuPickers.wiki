@@ -1,4 +1,3 @@
-### Json PrefetchList Picker
 
 * Data Source: [[Json|Data Source Json]]
 * Editor Control: [[PrefetchList Picker|Editor Control PrefetchList Picker]]

@@ -1,4 +1,3 @@
-### Json RadioButton Picker
 
 * Data Source: [[Json|Data Source Json]]
 * Editor Control: [[RadioButton Picker|Editor Control RadioButton Picker]]

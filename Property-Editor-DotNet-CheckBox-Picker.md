@@ -1,5 +1,3 @@
-### DotNet CheckBox Picker
-
 
 * Data Source: [[DotNet|Data Source DotNet]]
 * Editor Control: [[CheckBox Picker|Editor Control CheckBox Picker]]

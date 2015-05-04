@@ -1,4 +1,3 @@
-### Xml RadioButton Picker
 
 * Data Source: [[Xml|Data Source Xml]]
 * Editor Control: [[RadioButton Picker|Editor Control RadioButton Picker]]

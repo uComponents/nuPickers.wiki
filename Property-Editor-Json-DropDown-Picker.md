@@ -1,4 +1,3 @@
-### Json DropDown Picker
 
 * Data Source: [[Json|Data Source Json]]
 * Editor Control: [[DroDown Picker|Editor Control DropDown Picker]]
