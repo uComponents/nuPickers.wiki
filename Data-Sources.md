@@ -1,4 +1,4 @@
-Data Sources are used to supply a collection of Key / Label pairs to the [[Editor Controls]] (both the key and label are returned as strings).
+Data Sources are used to supply a collection of Key / Label pairs to the [[Editor Controls]].
 
 * [[DotNet | Data Source DotNet]]
 * [[Enum | Data Source Enum]]
