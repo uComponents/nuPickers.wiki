@@ -1,4 +1,5 @@
 ### Config
+[[Images/EditorControlCheckBoxPickerConfig.png]]
 
 ### Editor
 
