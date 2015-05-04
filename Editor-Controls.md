@@ -5,4 +5,4 @@
 
 ### Non-Pickers
 
-Read only rendering of items as supplied by [[Data Sources | Data Sources]]. Currently only [[RelationLabels | Editor Control Relation Labels]] exists.
+Each of the [[Data Sources]] can be used with a [[Labels Editor|Editor Control Labels]].
