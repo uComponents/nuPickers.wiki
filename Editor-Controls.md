@@ -1,8 +1,8 @@
-### Pickers
+Editor Controls render, and allow for selection items as supplied by a [[Data Source|Data Sources]].
 
-[[CheckBox | Editor Control CheckBox Picker]], [[DropDown | Editor Control DropDown Picker]] and [[RadioButton | Editor Control RadioButton Picker]] are all standard UI controls, whilst the [[PrefetchList | Editor Control PrefetchList Picker]] and [[TypeaheadList | Editor Control TypeaheadList Picker ]] controls offer more granular validation options and the ability to sort.
-
-
-### Non-Pickers
-
-Each of the [[Data Sources]] can be used with a [[Labels Editor|Editor Control Labels]].
+* [[CheckBox Picker| Editor Control CheckBox Picker]]
+* [[DropDown Picker| Editor Control DropDown Picker]] 
+* [[Labels|Editor Control Labels]]
+* [[RadioButton Picker | Editor Control RadioButton Picker]]
+* [[PrefetchList Picker | Editor Control PrefetchList Picker]]
+* [[TypeaheadList Picker | Editor Control TypeaheadList Picker ]]
