@@ -19,7 +19,7 @@ The property editors in nuPickers each consist of a [[Data Scource|Data Sources]
 | [[Json Labels|Property Editor Json Labels]]                                   |           -           |         X          |  -               |
 | [[Json PrefetchList Picker|Property Editor Json PrefetchList Picker]]         |           X           |         X          |  csv, xml, json  |
 | [[Json RadioButton Picker|Property Editor Json RadioButton Picker]]           |           X           |         X          |  csv, xml, json  |
-| [[Json TypeaheadList Picker|Property Editor Json Typeahead Picker]]           |           X           |         X          |  xml, json       |
+| [[Json TypeaheadList Picker|Property Editor Json TypeaheadList Picker]]       |           X           |         X          |  xml, json       |
 | [[Lucene CheckBox Picker |Property Editor Lucene CheckBox Picker]]            |           X           |         X          |  csv, xml, json  |
 | [[Lucene DropDown Picker|Property Editor Lucene DropDown Picker]]             |           X           |                    |  csv, xml, json  |
 | [[Lucene Labels|Property Editor Lucene Labels]]                               |           -           |         X          |  -               |
