@@ -1,4 +1,4 @@
-* [[Home|Home]]
+* [[Property Editors|Property Editors]]
 * [[Data Sources|Data Sources]]
 * [[Editor Controls|Editor Controls]]
 * [[Custom Labels|Custom Labels]]
