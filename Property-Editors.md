@@ -5,18 +5,18 @@ The property editors in nuPickers each consist of a [[Data Scource|Data Sources]
 | ------------------------------------------------------------------------------|:---------------------:|:------------------:|:----------------:|
 | [[DotNet CheckBox Picker|Property Editor DotNet CheckBox Picker]]             |           X           |         X          |  csv, xml, json  |
 | [[DotNet DropDown Picker|Property Editor DotNet DropDown Picker]]             |           X           |                    |  csv, xml, json  |
-| [[~~DotNet Labels~~|Property Editor DotNet Labels]]                           |           -           |         X          |  -               | 
+| [[DotNet Labels|Property Editor DotNet Labels]]                               |           -           |         X          |  -               | 
 | [[DotNet PrefetchList Picker|Property Editor DotNet PrefetchList Picker]]     |           X           |         X          |  csv, xml, json  |
 | [[DotNet RadioButton Picker|Property Editor DotNet RadioButton Picker]]       |           X           |         X          |  csv, xml, json  |
 | [[DotNet TypeaheadList Picker|Property Editor DotNet TypeaheadList Picker]]   |           X           |         X          |  xml, json       |
 | [[Enum CheckBox Picker|Property Editor Enum CheckBox Picker]]                 |                       |         X          |  csv, xml, json  |
 | [[Enum DropDown Picker|Property Editor Enum DropDown Picker]]                 |                       |                    |  csv, xml, json  |
-| [[~~Enum Labels~~|Property Editor Enum Labels]]                               |           -           |         X          |  -               |
+| [[Enum Labels|Property Editor Enum Labels]]                                   |           -           |         X          |  -               |
 | [[Enum PrefetchList Picker|Property Editor Enum PrefetchList Picker]]         |                       |         X          |  csv, xml, json  |
 | [[Enum RadioButton Picker|Property Editor Enum RadioButton Picker]]           |                       |         X          |  csv, xml, json  |
 | [[Json CheckBox Picker|Property Editor Json CheckBox Picker]]                 |           X           |         X          |  csv, xml, json  |
 | [[Json DropDown Picker|Property Editor Json DropDown Picker]]                 |           X           |                    |  csv, xml, json  |
-| [[~~Json Labels~~|Property Editor Json Labels]]                               |           -           |         X          |  -               |
+| [[Json Labels|Property Editor Json Labels]]                                   |           -           |         X          |  -               |
 | [[Json PrefetchList Picker|Property Editor Json PrefetchList Picker]]         |           X           |         X          |  csv, xml, json  |
 | [[Json RadioButton Picker|Property Editor Json RadioButton Picker]]           |           X           |         X          |  csv, xml, json  |
 | [[Json TypeaheadList Picker|Property Editor Json Typeahead Picker]]           |           X           |         X          |  xml, json       |
