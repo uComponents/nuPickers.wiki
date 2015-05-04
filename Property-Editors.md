@@ -3,8 +3,8 @@ The property editors in nuPickers each consist of a [[Data Scource|Data Sources]
 
 | Property Editor                                                               | [[Relation Mapping]]  | [[Custom Labels]]  | [[Save Formats]] |
 | ------------------------------------------------------------------------------|:---------------------:|:------------------:|:----------------:|
-| [[DotNet CheckBox Picker|PropertyEditor DotNet CheckBox Picker]]              |           X           |         X          |  csv, xml, json  |
-| [[DotNet DropDown Picker|PropertyEditor DotNet DropDown Picker]]              |           X           |                    |  csv, xml, json  |
+| [[DotNet CheckBox Picker|Property Editor DotNet CheckBox Picker]]              |           X           |         X          |  csv, xml, json  |
+| [[DotNet DropDown Picker|Property Editor DotNet DropDown Picker]]              |           X           |                    |  csv, xml, json  |
 | ~~DotNet Labels~~                                                             |           -           |         X          |  -               | 
 | DotNet PrefetchList Picker                                                    |           X           |         X          |  csv, xml, json  |
 | DotNet RadioButton Picker                                                     |           X           |         X          |  csv, xml, json  |
