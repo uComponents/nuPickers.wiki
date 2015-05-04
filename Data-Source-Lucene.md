@@ -1,1 +1,1 @@
-Lucene
+[[Images/LuceneDataSourceConfig.png]]
