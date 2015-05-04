@@ -1,4 +1,5 @@
 ### Config
+The DropDown Picker currently doesn't have any configuration options.
 
 ### Editor
 
