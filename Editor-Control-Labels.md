@@ -1,0 +1,1 @@
+The label property editors render collections of data as supplied by a [[Data Source|Data Sources]].

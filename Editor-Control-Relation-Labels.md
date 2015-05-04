@@ -1,5 +1,0 @@
-### Relation Labels 
-
-#### Configuration
-
-#### Editor
