@@ -24,7 +24,7 @@ nuPickers is a single file _uComponents.nuPickers.dll_ containing a collection o
 | [[Lucene Labels|Property Editor Lucene Labels]]                               |           -           |         X          |  -               |
 | [[Lucene PrefetchList Picker|Property Editor Lucene PrefetchList Picker]]     |           X           |         X          |  csv, xml, json  |
 | [[Lucene RadioButton Picker|Property Editor Lucene RadioButton Picker]]       |           X           |         X          |  csv, xml, json  |
-| <span style="white-space:nowrap;">[[Lucene TypeaheadList Picker|Property Editor Lucene TypeaheadList Picker]]</span>   |           X           |         X          |  xml, json       |
+| [[Lucene TypeaheadList Picker|Property Editor Lucene TypeaheadList Picker]]   |           X           |         X          |  xml, json       |
 | [[Relation Labels|Property Editor Relation Labels]]                           |           -           |         X          |  -               |
 | [[Sql CheckBox Picker|Property Editor Sql CheckBox Picker]]                   |           X           |         X          |  csv, xml, json  |
 | [[Sql DropDown Picker|Property Editor Sql DropDown Picker]]                   |           X           |                    |  csv, xml, json  |
