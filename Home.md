@@ -40,4 +40,4 @@ nuPickers is a collection of Umbraco v7 Property Editors each comprised of a [[D
 | [[Xml TypeaheadList Picker|Property Editor Xml TypeaheadList Picker]]         |           X           |         X          |  xml, json       |
 
 
-
+(a dash indicates that the feature isn't relevant, whilst an empty cell indicates that it could be implemented).
