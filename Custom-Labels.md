@@ -14,6 +14,8 @@ As an example we'll use a CheckBox Picker configured to select Members, and use 
 [[Images/CustomLabelExampleNewMacro.png]]
 
 #### Step 2 - Specify any Parameters that will be used:
+[[Images/CustomLabelExampleMacroParameters.png]]
+
 Any of the following parameters can be used (but they must be specified within the Umbraco configuration if used):
 
 * _contextId_ - the current document / media or member being edited
@@ -23,8 +25,6 @@ Any of the following parameters can be used (but they must be specified within t
 * _keys_ - the full collection of all item keys
 * _counter_ - the index of the current item being processed
 * _total_ - the total number of items
-
-[[Images/CustomLabelExampleMacroParameters.png]]
 
 #### Step 3 - Macro code:
 ```
