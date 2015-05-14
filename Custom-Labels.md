@@ -1,6 +1,6 @@
 Custom labels (the [Monster Awesome](https://twitter.com/greystate/status/480970366152888320) feature) are optional but offer the ability to fully customise the mark-up for each item rendered by the [[Editor Control|Editor Controls]].
 
-Normally the label for each item is supplied by the [[Data Source|Data Sources]], but this behaviour can be overridden using Custom Labels by selecting a Macro.
+Normally the label for each item is supplied by the [[Data Source|Data Sources]], but this behaviour can be overridden with Custom Labels by selecting a Macro.
 
 When a Macro is set, it's executed for each item and the resulting response used for it's label (if an empty response is returned, then the item is excluded - this has (an unintended) but additional benefit of being able to filter out items).
 
