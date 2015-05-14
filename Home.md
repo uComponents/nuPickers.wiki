@@ -1,4 +1,4 @@
-nuPickers is a single file _uComponents.nuPickers.dll_ containing a collection of Umbraco v7 Property Editors each made up from a [[Data Source|Data Sources]] and an [[Editor Control|Editor Controls]].
+nuPickers is a collection of Umbraco v7 Property Editors each comprised of a [[Data Source|Data Sources]] and an [[Editor Control|Editor Controls]].
 
 | Property Editor                                                               | [[Relation Mapping]]  | [[Custom Labels]]  | [[Save Formats]] |
 | ------------------------------------------------------------------------------|:---------------------:|:------------------:|:----------------:|
