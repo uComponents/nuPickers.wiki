@@ -1,5 +1,20 @@
 [[Images/SqlDataSourceConfig.png]]
 
+SQL examples using the Umbraco database:
+
+#### Umbraco Member Type Picker
+    SELECT      id AS 'Key',
+                [text] AS 'Label'
+    FROM        umbracoNode
+    WHERE       nodeObjectType = '366e63b9-880f-4e13-a61c-98069b029728'
+    ORDER BY    Label
+
+#### Umbraco Macro Picker
+    SELECT      id AS 'Key',
+                macroName AS 'Label'
+    FROM        cmsMacro
+    ORDER BY    Label
+
 ### Property Editors
 * [[Sql CheckBox Picker|Property Editor Sql CheckBox Picker]]
 * [[Sql DropDown Picker|Property Editor Sql DropDown Picker]]
