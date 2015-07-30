@@ -18,7 +18,7 @@ Three XPath expressions are required to configure how key / labels are generated
 * All **Textpage** nodes where a media item has been selected in their **pageImage** property:  
 `//Textpage[normalize-space(pageImage)]`
 
-* Select all nodes with alias **NewsItem** that are underneath a node with alias **News** on the current site (indicated with a site node of alias **HomePage**: `$ancestorOrSelf/ancestor-or-self::HomePage[position()=1]//News//NewsItem`
+* Select all nodes with alias **NewsItem** that are underneath a node with alias **News** on the current site (indicated with a site node of alias **HomePage**): `$ancestorOrSelf/ancestor-or-self::HomePage[position()=1]//News//NewsItem`
 
 ### Media
 
