@@ -25,11 +25,11 @@ The picker property editors can be configured with a Save Format to determine ho
 <Picker>
 
   <Picked Key="keyValue1">
-    <!CDATA[labelValue1]]>
+    <![CDATA[labelValue1]]>
   </Picked>
 
   <Picked Key="keyValue2">
-    <!CDATA[labelValue2]]>
+    <![CDATA[labelValue2]]>
   </Picked>
 
   ...
