@@ -1,10 +1,16 @@
 ## Example with custom labels for color swatches
 
-macro partial
+This example will demonstrate how to use custom labels to present a styled version of color swatches for the editor instead of just a list of radio buttons.
+
+Step 1 - Create a Macro:
+
+Step 2 - Specify any Parameters that will be used:
+
+Step 3 - Macro code:
 ```
 @inherits Umbraco.Web.Macros.PartialViewMacroPage
 @{
-	IPublishedContent content = Umbraco.TypedContent(Model.MacroParameters["key"]);
+    IPublishedContent content = Umbraco.TypedContent(Model.MacroParameters["key"]);
     if (content != null)
     {
 		int value = content.Id;
@@ -134,3 +140,5 @@ macro partial
 	</style>
 }
 ```
+
+## Final result
