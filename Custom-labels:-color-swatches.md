@@ -8,7 +8,7 @@ This example will demonstrate how to use custom labels to present a styled versi
 
 #### Step 3 - Macro code:
 
-We request the macro parameter _key_ which in this case is the node with the property.
+We request the macro parameter _key_ which in this case is validated against the node id of content nodes.
 ```
 @inherits Umbraco.Web.Macros.PartialViewMacroPage
 @{
