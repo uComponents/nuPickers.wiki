@@ -143,7 +143,7 @@ We request the macro parameter _key_ which in this case is the node with the pro
 }
 ```
 
-#### Step 4 - Create a Datatype:
+#### Step 4 - Create a Datatype and set the custom label:
 * Property editor: (nuPickers: Xml RadioButton)
 * Xml Data: Content
 * XPath: //*[name() = 'Color']
