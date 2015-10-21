@@ -159,4 +159,4 @@ In this demo the project fetch data from content nodes with a document type with
 
 ## Final result
 
-![Color Swatches](http://dev.bjarnefyrstenborg.dk/nuPickers_ColorSwatches/color_swatches.jpg)
+![Color Swatches](http://dev.bjarnefyrstenborg.dk/nuPickers_ColorSwatches/color_swatches.png)
