@@ -2,11 +2,13 @@
 
 This example will demonstrate how to use custom labels to present a styled version of color swatches for the editor instead of just a list of radio buttons.
 
-Step 1 - Create a Macro:
+#### Step 1 - Create a Macro:
 
-Step 2 - Specify any Parameters that will be used:
+#### Step 2 - Specify any Parameters that will be used:
 
-Step 3 - Macro code:
+#### Step 3 - Macro code:
+
+We request the macro parameter _key_ which in this case is the node with the property.
 ```
 @inherits Umbraco.Web.Macros.PartialViewMacroPage
 @{
@@ -140,5 +142,15 @@ Step 3 - Macro code:
 	</style>
 }
 ```
+
+#### Step 4 - Create a Datatype:
+* Property editor: (nuPickers: Xml RadioButton)
+* Xml Data: Content
+* XPath: //*[name() = 'Color']
+* Key XPath: @id
+* Label Xpath: @nodeName
+* Custom Label: Color Swatches
+
+In this demo the project fetch data from content nodes with a document type with alias _Color_ and use the node id as key (matching each "case" in the macro code). You can of course use another nuPickers property editor and fetch data in a another way.
 
 ## Final result
