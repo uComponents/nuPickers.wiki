@@ -4,7 +4,11 @@ This example will demonstrate how to use custom labels to present a styled versi
 
 #### Step 1 - Create a Macro:
 
+![Macro Properties](http://dev.bjarnefyrstenborg.dk/nuPickers_ColorSwatches/macro_properties.png)
+
 #### Step 2 - Specify any Parameters that will be used:
+
+![Macro Parameters](http://dev.bjarnefyrstenborg.dk/nuPickers_ColorSwatches/macro_parameters.png)
 
 #### Step 3 - Macro code:
 
@@ -154,3 +158,5 @@ We request the macro parameter _key_ which in this case is validated against the
 In this demo the project fetch data from content nodes with a document type with alias _Color_ and use the node id as key (matching each "case" in the macro code). You can of course use another nuPickers property editor and fetch data in a another way.
 
 ## Final result
+
+![Color Swatches](http://dev.bjarnefyrstenborg.dk/nuPickers_ColorSwatches/color_swatches.jpg)
