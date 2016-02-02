@@ -1,4 +1,4 @@
-Editor Controls render, and allow for selection items as supplied by a [[Data Source|Data Sources]].
+Editor Controls render, and can allow items (as supplied by a [[Data Source|Data Sources]]) to be picked. All of the Editor Controls are Pickers with the exception of Labels (as that's read only).
 
 * [[CheckBox Picker| Editor Control CheckBox Picker]]
 * [[DropDown Picker| Editor Control DropDown Picker]] 
