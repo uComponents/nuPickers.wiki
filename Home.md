@@ -1,5 +1,7 @@
 nuPickers is a collection of Umbraco v7 Property Editors each comprised of a [[Data Source|Data Sources]] and an [[Editor Control|Editor Controls]].
 
+The Xml pickers can be configured to use either the built-in Umbraco Content, Media or Members, or an external XML source such as URL or file. See [[Data Source Xml | Date Source Xml]]
+
 | Property Editor                                                               | [[Relation Mapping]]  | [[Custom Labels]]  | [[Save Formats]] |
 | ------------------------------------------------------------------------------|:---------------------:|:------------------:|:----------------:|
 | [[DotNet CheckBox Picker|Property Editor DotNet CheckBox Picker]]             |           X           |         X          |  csv, xml, json  |
