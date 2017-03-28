@@ -10,7 +10,7 @@ When a Bidirectional Relation Type is selected, a new Save Format option becomes
 
 [[Images/RelationMappingConfigBidirectional.png]]
 
-If the Save Format is set to Relations Only, this ensures no local value is stored on the item being edited, causing the picked keys to be loaded from the relations data - this enables pickers to be 'wired-up' such that changing a picker on one end will cause any corresponding pickers to 'update'.
+If the Save Format is set to Relations Only, this ensures no local value is stored on the item being edited, causing the picked keys to be loaded from the relations data - this enables pickers to be 'wired-up' such that changing a picker on one end will cause any corresponding pickers to 'update'. Note that this currentlly only work if you are using the same picker (data type) on both sides.
 
 For example using a picker to pick related products, and product 1 picks product 3, then product 3 will be updated such that it has picked product 1.
 
