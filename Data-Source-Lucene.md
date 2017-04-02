@@ -1,5 +1,10 @@
 [[Images/LuceneDataSourceConfig.png]]
 
+Example raw query using the default Examine 'InternalSearcher', to return all content
+
+    +__IndexType: content
+
+
 ### Property Editors
 * [[Lucene CheckBox Picker|Property Editor Lucene CheckBox Picker]]
 * [[Lucene DropDown Picker|Property Editor Lucene DropDown Picker]]
