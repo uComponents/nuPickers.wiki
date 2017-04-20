@@ -15,6 +15,16 @@ SQL examples using the Umbraco database:
     FROM        cmsMacro
     ORDER BY    Label
 
+#### Hard-coded collection
+
+    SELECT * FROM 
+    (VALUES 
+    	('key1', 'label3'), 
+    	('key2', 'label3'), 
+    	('key3', 'label3')
+    ) x([Key], Label)
+
+
 ### Property Editors
 * [[Sql CheckBox Picker|Property Editor Sql CheckBox Picker]]
 * [[Sql DropDown Picker|Property Editor Sql DropDown Picker]]
