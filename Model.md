@@ -1,8 +1,23 @@
-All nuPicker property editors return a [[Picker|https://github.com/uComponents/nuPickers/blob/master/source/nuPickers/Picker.cs]] object. This has a property "PickedKeys" which is a `IEnumerable<string>` this  collection will always contain the raw keys (id's etc) of the picked items.
+All property editors can return a [[Picker|https://github.com/uComponents/nuPickers/blob/release/source/nuPickers/Picker.cs]] object as their model.
+This can be done using the built-in Umbraco PropertyValueConverter, or via the public constructor (supplying a content, media or memeber id together with a property alias): 
+
+    @using nuPicker;
+
+    var picker = new Picker(1000, "examplePicker");
+
+There is also an extension method available on IPublishedContent:
+
+    @using nuPicker;
+    @using nuPickers.Extensions;
+
+    var content new UmbracoHelper(UmbracoContext.Current).TypedContent(1000);        
+    
+    var picker = content.GetPicker("examplePicker);
+
+
+The Picker object has a property "PickedKeys" which is a `IEnumerable<string>` this  collection will always contain the raw keys (id's etc) of the picked items.
 
 For all of the typed models you will need to have a reference to nuPickers. 
-
-e.g. `@using nuPickers`
 
 ## Rendering the nuPicker Raw Keys
 
