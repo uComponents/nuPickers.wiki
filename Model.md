@@ -15,11 +15,9 @@ There is also an extension method available on IPublishedContent:
     var picker = content.GetPicker("examplePicker);
 
 
-The Picker object has a property "PickedKeys" which is a `IEnumerable<string>` this  collection will always contain the raw keys (id's etc) of the picked items.
-
-For all of the typed models you will need to have a reference to nuPickers. 
 
 ## Rendering the nuPicker Raw Keys
+The Picker object has a property "PickedKeys" which is a `IEnumerable<string>` this  collection will always contain the raw keys (id's etc) of the picked items.
 
 ### Strongly Typed IPublishedContent Model Example
 

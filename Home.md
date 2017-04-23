@@ -1,7 +1,8 @@
-nuPickers is a collection of Umbraco v7 Property Editors, where each is comprised of a [[Data Source|Data Sources]] (to supply the options) and an [[Editor Control|Editor Controls]] (to present those options).
-Each of the pickers can be configured to use a specific [[Save Format|Save Formats]] (csv, xml, json) and some support [[Relation Mapping]] (using Umbraco relations) and [[Custom Labels]] (where each of the options presented can have fully customisable markup).
+nuPickers is a collection of Umbraco v7 property-editors, where each is comprised of a [[Data Source|Data Sources]] (to supply the options) and an [[Editor Control|Editor Controls]] (to present those options).
 
-There is a built-in Umbraco PropertyValueConverter that will return a [[Picker|https://github.com/uComponents/nuPickers/blob/release/source/nuPickers/Picker.cs]] object for the [[Model]]. 
+Each of the pickers can be configured to use a specific [[Save Format|Save Formats]] (csv, xml, json) and some support [[Relation Mapping]] (using Umbraco relations).
+ 
+Most property-editors support [[Custom Labels]] (where each of the options presented can have fully customisable markup), and all can return a common [[Model]]. 
 
 
 | Property Editor                                                               | Save Formats  | Relation Mapping | Custom Labels |
