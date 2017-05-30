@@ -6,7 +6,14 @@ SQL examples using the Umbraco database:
     SELECT      id AS 'Key',
                 [text] AS 'Label'
     FROM        umbracoNode
-    WHERE       nodeObjectType = '366e63b9-880f-4e13-a61c-98069b029728'
+    WHERE       nodeObjectType = '9B5416FB-E72F-45A9-A07B-5A9A2709CE43'
+    ORDER BY    Label
+
+#### Umbraco Member Group Picker
+    SELECT      id AS 'Key',
+                [text] AS 'Label'
+    FROM        umbracoNode
+    WHERE       nodeObjectType = '366E63B9-880F-4E13-A61C-98069B029728'
     ORDER BY    Label
 
 #### Umbraco Macro Picker
