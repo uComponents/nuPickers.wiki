@@ -15,7 +15,7 @@ public enum ExampleColours
   Green,
 
   [EnumDataSource(Key="#7FFFD4", Label="Aqua Marine")]
-  AuqaMarine  
+  AquaMarine  
 }
 ```
 
