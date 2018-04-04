@@ -19,7 +19,7 @@ Most property-editors support [[Custom Labels]] (where each of the options prese
 | [[Enum PrefetchList Picker|Property Editor Enum PrefetchList Picker]]         |       X       |                  |       X       |     
 | [[Enum RadioButton Picker|Property Editor Enum RadioButton Picker]]           |       X       |                  |       X       |     
 | [[Json CheckBox Picker|Property Editor Json CheckBox Picker]]                 |       X       |         X        |       X       |     
-| [[Json DropDown Picker|Property Editor Json DropDown Picker]]                 |       X       |         X        |               |     
+| [[Json DropDown Picker|Property Editor Json DropDown Picker]]                 |       X       |         -        |               |     
 | [[Json Labels|Property Editor Json Labels]]                                   |       -       |         -        |       X       |     
 | [[Json PrefetchList Picker|Property Editor Json PrefetchList Picker]]         |       X       |         X        |       X       |     
 | [[Json RadioButton Picker|Property Editor Json RadioButton Picker]]           |       X       |         X        |       X       |     
